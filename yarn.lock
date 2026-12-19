@@ -466,16 +466,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jujulego/jill@npm:3.1.1":
-  version: 3.1.1
-  resolution: "@jujulego/jill@npm:3.1.1"
+"@jujulego/jill@npm:3.1.2":
+  version: 3.1.2
+  resolution: "@jujulego/jill@npm:3.1.2"
   dependencies:
     "@sentry/node": "npm:^11.0.0"
     "@swc/helpers": "npm:^0.5.0"
     yargs: "npm:^18.0.0"
   bin:
     jill: bin/jill.js
-  checksum: 10c0/c62d06afd9f79d8824e8635516a2e1c4583a8104c11f7c6966e91e5beb4cb6665150e0f6765bc36c4f677030606b24339a2aeb0259e9517c7249eb0156b23ca3
+  checksum: 10c0/9ec040a2cbed3d7c3573d9e051a949dc5c7580134f62b284f9821f8e389193304d09f9c2e5aaea414ac0b2fcf2ec3e5cffb275f78c614bde0acf130caf777845
   languageName: node
   linkType: hard
 
@@ -484,7 +484,7 @@ __metadata:
   resolution: "@jujulego/vite-plugin-swc@workspace:."
   dependencies:
     "@eslint/js": "npm:10.0.1"
-    "@jujulego/jill": "npm:3.1.1"
+    "@jujulego/jill": "npm:3.1.2"
     "@microsoft/eslint-formatter-sarif": "npm:3.1.0"
     "@rollup/plugin-swc": "npm:0.5.1"
     "@swc/cli": "npm:0.8.0"
